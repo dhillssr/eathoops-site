@@ -103,16 +103,13 @@ p:last-child{margin-bottom:0;}
   background-image:url('images/hero-bg.png');
   background-position:center right;background-repeat:no-repeat;background-size:auto;
   display:flex;align-items:center;
-  padding-top:10vh;
 }
 .hero-inner{width:100%;display:flex;align-items:center;}
 .hero-content{
   flex:0 0 50%;max-width:50%;z-index:2;
-  padding:0 5% 2% 0;
+  padding:0 10% 2% 0;
 }
-.hero-content .btn-primary,
-.academy-hero-content .btn-primary,
-.contact-hero-content .btn-primary{padding:20px 30px;}
+
 .hero-title{
   font-family:'Yanone Kaffeesatz',sans-serif;
   font-size:176px;font-weight:700;
@@ -122,7 +119,7 @@ p:last-child{margin-bottom:0;}
 }
 .hero-text{
   font-size:15px;line-height:24px;color:#404040;
-  margin-bottom:40px;max-width:480px;
+  margin-bottom:20px;max-width:480px;
 }
 .hero-image-wrap{
   flex:0 0 50%;max-width:50%;
@@ -482,7 +479,8 @@ p:last-child{margin-bottom:0;}
   .hero-image-wrap{padding-bottom:80px;}
   .testimonial-text{font-size:28px;line-height:38px;}
 
-  .hero-section,.academy-hero,.contact-hero{padding:0 5%;padding-top:10vh;}
+  .hero-section{padding:0 4%;background-position:98% 30%;background-size:55% auto;}
+  .academy-hero,.contact-hero{padding:0 4%;}
   .basketball-section{padding:120px 5% 140px;}
   .training-section{padding:60px 5% 20px;}
   .sponsors-section{padding:80px 5% 100px;}
@@ -505,6 +503,7 @@ p:last-child{margin-bottom:0;}
   .header-nav{display:none;}
   .hamburger{display:flex;}
 
+  .hero-section{padding:2% 6%;background-position:50% 20%;background-size:70% auto;}
   .hero-inner,.academy-hero-inner,.contact-hero-inner{flex-direction:column-reverse;}
   .hero-content,.academy-hero-content,.contact-hero-content{
     flex:0 0 100%;max-width:100%;padding:30px 0 0;
