@@ -107,7 +107,7 @@ p:last-child{margin-bottom:0;}
 .hero-inner{width:100%;display:flex;flex-wrap:wrap;align-items:center;}
 .hero-content{
   flex:0 0 50%;max-width:50%;z-index:2;
-  padding:0 10% 2% 0;
+  padding:0 5% 2% 10%;
 }
 
 .hero-title{
@@ -124,7 +124,7 @@ p:last-child{margin-bottom:0;}
 .hero-image-wrap{
   flex:0 0 50%;max-width:50%;
   position:relative;display:flex;
-  align-items:flex-end;justify-content:flex-end;
+  align-items:flex-end;justify-content:flex-start;
   min-height:75vh;padding-bottom:143px;
 }
 .hero-player{
